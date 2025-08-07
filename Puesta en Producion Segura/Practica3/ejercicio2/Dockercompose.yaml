@@ -1,0 +1,74 @@
+services:
+  nc:
+    image: nextcloud:apache
+    restart: always
+    ports:
+      - 80:80
+    volumes:
+      - nc_data:/var/www/html:ro  #solo lectura#
+    networks:
+      - red1
+      - red2
+    environment:
+      - REDIS_HOST=redis
+      - MYSQL_HOST=db
+      - MYSQL_DATABASE=nextcloud
+      - MYSQL_USER=nextcloud
+      - MYSQL_PASSWORD=nextcloud
+    user: 1000:1000 #usuario no root#
+    tmpfs: /tmp
+    deploy:
+      resources:
+        limits:
+          memory: 500m
+          cpus: "0.5"
+        reservations:
+          memory: 128m
+  redis:
+    image: redis:alpine
+    restart: always
+    user: 1000:1000   #user no root 
+    networks:
+      - red1
+    expose:
+      - 6379
+    cap_drop:
+      - ALL     # limitar kernel
+    tmpfs: /tmp
+    deploy:
+      resources:
+        limits:
+          memory: 256m
+          cpus: "0.2"
+        reservations:
+          memory: 64m 
+  db:
+    image: mariadb:10.5
+    command: --transaction-isolation=READ-COMMITTED --binlog-format=ROW
+    restart: always
+    volumes:
+      - db_data:/var/lib/mysql:ro  #solo lectura
+    networks:
+      - red2
+    environment:
+      - MYSQL_DATABASE=nextcloud
+      - MYSQL_USER=nextcloud
+      - MYSQL_ROOT_PASSWORD=nextcloud
+      - MYSQL_PASSWORD=nextcloud
+    expose:
+      - 3306
+    user: 1000:1000  #user no root
+    tmpfs: /tmp
+    deploy:
+      resources:
+        limits:
+          memory: 1g
+          cpus: "0.75"
+        reservations:
+          memory: 512m
+volumes:
+  db_data:
+  nc_data:
+networks:
+  red1:
+  red2:

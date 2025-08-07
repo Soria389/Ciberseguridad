@@ -1,0 +1,48 @@
+-------------------------------------------------------------------------------
+Test set: bmicalc.bbd.RunCucumberTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 0.319 s <<< FAILURE! - in bmicalc.bbd.RunCucumberTest
+BMI Calculation.Categorize BMI as underweight  Time elapsed: 0.012 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: java.lang.String@26ceffa8<UNDERWEIGHT> but was: bmicalc.ObesityCategory@600b90df<UNDERWEIGHT>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1142)
+	at bmicalc.bbd.StepDefinitions.bmi_category_should_be(StepDefinitions.java:66)
+	at ✽.BMI category should be "UNDERWEIGHT"(classpath:bmicalc/bbd/bmi.feature:35)
+
+BMI Calculation.Categorize BMI as normal  Time elapsed: 0.004 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: java.lang.String@130e116b<NORMAL> but was: bmicalc.ObesityCategory@e383572<NORMAL>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1142)
+	at bmicalc.bbd.StepDefinitions.bmi_category_should_be(StepDefinitions.java:66)
+	at ✽.BMI category should be "NORMAL"(classpath:bmicalc/bbd/bmi.feature:41)
+
+BMI Calculation.Categorize BMI as overweight  Time elapsed: 0.005 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: java.lang.String@363a52f<OVERWEIGHT> but was: bmicalc.ObesityCategory@60856961<OVERWEIGHT>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1142)
+	at bmicalc.bbd.StepDefinitions.bmi_category_should_be(StepDefinitions.java:66)
+	at ✽.BMI category should be "OVERWEIGHT"(classpath:bmicalc/bbd/bmi.feature:47)
+
+BMI Calculation.Categorize BMI as obese  Time elapsed: 0.02 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: java.lang.String@a4add54<OBESE> but was: bmicalc.ObesityCategory@141e5bef<OBESE>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1142)
+	at bmicalc.bbd.StepDefinitions.bmi_category_should_be(StepDefinitions.java:66)
+	at ✽.BMI category should be "OBESE"(classpath:bmicalc/bbd/bmi.feature:54)
+

@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="bmicalc.bbd.RunCucumberTest" time="0.319" tests="5" errors="0" skipped="0" failures="4">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/home/sorialozano/Documentos/pps-Soria389/bmicalc/target/test-classes:/home/sorialozano/Documentos/pps-Soria389/bmicalc/target/classes:/home/sorialozano/.m2/repository/io/cucumber/cucumber-java/7.0.0/cucumber-java-7.0.0.jar:/home/sorialozano/.m2/repository/io/cucumber/cucumber-core/7.0.0/cucumber-core-7.0.0.jar:/home/sorialozano/.m2/repository/io/cucumber/cucumber-gherkin/7.0.0/cucumber-gherkin-7.0.0.jar:/home/sorialozano/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.0.0/cucumber-gherkin-messages-7.0.0.jar:/home/sorialozano/.m2/repository/io/cucumber/messages/17.1.1/messages-17.1.1.jar:/home/sorialozano/.m2/repository/io/cucumber/tag-expressions/4.0.2/tag-expressions-4.0.2.jar:/home/sorialozano/.m2/repository/io/cucumber/cucumber-expressions/13.0.1/cucumber-expressions-13.0.1.jar:/home/sorialozano/.m2/repository/io/cucumber/datatable/7.0.0/datatable-7.0.0.jar:/home/sorialozano/.m2/repository/io/cucumber/cucumber-plugin/7.0.0/cucumber-plugin-7.0.0.jar:/home/sorialozano/.m2/repository/io/cucumber/docstring/7.0.0/docstring-7.0.0.jar:/home/sorialozano/.m2/repository/io/cucumber/html-formatter/17.0.0/html-formatter-17.0.0.jar:/home/sorialozano/.m2/repository/io/cucumber/create-meta/6.0.1/create-meta-6.0.1.jar:/home/sorialozano/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/sorialozano/.m2/repository/io/cucumber/cucumber-junit-platform-engine/7.0.0/cucumber-junit-platform-engine-7.0.0.jar:/home/sorialozano/.m2/repository/org/junit/platform/junit-platform-engine/1.9.2/junit-platform-engine-1.9.2.jar:/home/sorialozano/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/home/sorialozano/.m2/repository/org/junit/platform/junit-platform-commons/1.9.2/junit-platform-commons-1.9.2.jar:/home/sorialozano/.m2/repository/org/junit/platform/junit-platform-suite/1.9.2/junit-platform-suite-1.9.2.jar:/home/sorialozano/.m2/repository/org/junit/platform/junit-platform-suite-api/1.9.2/junit-platform-suite-api-1.9.2.jar:/home/sorialozano/.m2/repository/org/junit/platform/junit-platform-suite-engine/1.9.2/junit-platform-suite-engine-1.9.2.jar:/home/sorialozano/.m2/repository/org/junit/platform/junit-platform-suite-commons/1.9.2/junit-platform-suite-commons-1.9.2.jar:/home/sorialozano/.m2/repository/org/junit/platform/junit-platform-launcher/1.9.2/junit-platform-launcher-1.9.2.jar:/home/sorialozano/.m2/repository/org/junit/jupiter/junit-jupiter/5.9.2/junit-jupiter-5.9.2.jar:/home/sorialozano/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.9.2/junit-jupiter-api-5.9.2.jar:/home/sorialozano/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.9.2/junit-jupiter-params-5.9.2.jar:/home/sorialozano/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.9.2/junit-jupiter-engine-5.9.2.jar:"/>
+    <property name="java.vm.vendor" value="Ubuntu"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://ubuntu.com/"/>
+    <property name="user.timezone" value="Europe/Madrid"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="ES"/>
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-17-openjdk-amd64/lib"/>
+    <property name="sun.java.command" value="/home/sorialozano/Documentos/pps-Soria389/bmicalc/target/surefire/surefirebooter-20241113195920872_3.jar /home/sorialozano/Documentos/pps-Soria389/bmicalc/target/surefire 2024-11-13T19-59-20_644-jvmRun1 surefire-20241113195920872_1tmp surefire_0-20241113195920872_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/home/sorialozano/Documentos/pps-Soria389/bmicalc/target/test-classes:/home/sorialozano/Documentos/pps-Soria389/bmicalc/target/classes:/home/sorialozano/.m2/repository/io/cucumber/cucumber-java/7.0.0/cucumber-java-7.0.0.jar:/home/sorialozano/.m2/repository/io/cucumber/cucumber-core/7.0.0/cucumber-core-7.0.0.jar:/home/sorialozano/.m2/repository/io/cucumber/cucumber-gherkin/7.0.0/cucumber-gherkin-7.0.0.jar:/home/sorialozano/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.0.0/cucumber-gherkin-messages-7.0.0.jar:/home/sorialozano/.m2/repository/io/cucumber/messages/17.1.1/messages-17.1.1.jar:/home/sorialozano/.m2/repository/io/cucumber/tag-expressions/4.0.2/tag-expressions-4.0.2.jar:/home/sorialozano/.m2/repository/io/cucumber/cucumber-expressions/13.0.1/cucumber-expressions-13.0.1.jar:/home/sorialozano/.m2/repository/io/cucumber/datatable/7.0.0/datatable-7.0.0.jar:/home/sorialozano/.m2/repository/io/cucumber/cucumber-plugin/7.0.0/cucumber-plugin-7.0.0.jar:/home/sorialozano/.m2/repository/io/cucumber/docstring/7.0.0/docstring-7.0.0.jar:/home/sorialozano/.m2/repository/io/cucumber/html-formatter/17.0.0/html-formatter-17.0.0.jar:/home/sorialozano/.m2/repository/io/cucumber/create-meta/6.0.1/create-meta-6.0.1.jar:/home/sorialozano/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/sorialozano/.m2/repository/io/cucumber/cucumber-junit-platform-engine/7.0.0/cucumber-junit-platform-engine-7.0.0.jar:/home/sorialozano/.m2/repository/org/junit/platform/junit-platform-engine/1.9.2/junit-platform-engine-1.9.2.jar:/home/sorialozano/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/home/sorialozano/.m2/repository/org/junit/platform/junit-platform-commons/1.9.2/junit-platform-commons-1.9.2.jar:/home/sorialozano/.m2/repository/org/junit/platform/junit-platform-suite/1.9.2/junit-platform-suite-1.9.2.jar:/home/sorialozano/.m2/repository/org/junit/platform/junit-platform-suite-api/1.9.2/junit-platform-suite-api-1.9.2.jar:/home/sorialozano/.m2/repository/org/junit/platform/junit-platform-suite-engine/1.9.2/junit-platform-suite-engine-1.9.2.jar:/home/sorialozano/.m2/repository/org/junit/platform/junit-platform-suite-commons/1.9.2/junit-platform-suite-commons-1.9.2.jar:/home/sorialozano/.m2/repository/org/junit/platform/junit-platform-launcher/1.9.2/junit-platform-launcher-1.9.2.jar:/home/sorialozano/.m2/repository/org/junit/jupiter/junit-jupiter/5.9.2/junit-jupiter-5.9.2.jar:/home/sorialozano/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.9.2/junit-jupiter-api-5.9.2.jar:/home/sorialozano/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.9.2/junit-jupiter-params-5.9.2.jar:/home/sorialozano/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.9.2/junit-jupiter-engine-5.9.2.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/sorialozano"/>
+    <property name="user.language" value="es"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-10-15"/>
+    <property name="java.home" value="/usr/lib/jvm/java-17-openjdk-amd64"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/home/sorialozano/Documentos/pps-Soria389/bmicalc"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="/home/sorialozano/Documentos/pps-Soria389/bmicalc/target/surefire/surefirebooter-20241113195920872_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.13+11-Ubuntu-2ubuntu124.04"/>
+    <property name="user.name" value="sorialozano"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="6.8.0-48-generic"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="/home/sorialozano/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-17"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="17.0.13"/>
+    <property name="user.dir" value="/home/sorialozano/Documentos/pps-Soria389/bmicalc"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Ubuntu"/>
+    <property name="java.vm.version" value="17.0.13+11-Ubuntu-2ubuntu124.04"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="Calculate BMI for valid values" classname="BMI Calculation" time="0.114">
+    <system-out><![CDATA[
+@tag @tag1
+Scenario: Calculate BMI for valid values &amp#27;[90m# bmicalc/bbd/bmi.feature:24&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mmass is &amp#27;[0m&amp#27;[32m&amp#27;[1m70.0&amp#27;[0m&amp#27;[32m kg&amp#27;[0m                  &amp#27;[90m# bmicalc.bbd.StepDefinitions.mass_is_kg(java.lang.Double)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mheight is &amp#27;[0m&amp#27;[32m&amp#27;[1m1.75&amp#27;[0m&amp#27;[32m m&amp#27;[0m                   &amp#27;[90m# bmicalc.bbd.StepDefinitions.height_is_m(java.lang.Double)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mBMI is calculated&amp#27;[0m                 &amp#27;[90m# bmicalc.bbd.StepDefinitions.bmi_is_calculated()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mBMI should be &amp#27;[0m&amp#27;[32m&amp#27;[1m22.8571428571&amp#27;[0m       &amp#27;[90m# bmicalc.bbd.StepDefinitions.bmi_should_be(java.lang.Double)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Categorize BMI as underweight" classname="BMI Calculation" time="0.012">
+    <failure message="expected: java.lang.String@26ceffa8&lt;UNDERWEIGHT&gt; but was: bmicalc.ObesityCategory@600b90df&lt;UNDERWEIGHT&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: java.lang.String@26ceffa8<UNDERWEIGHT> but was: bmicalc.ObesityCategory@600b90df<UNDERWEIGHT>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1142)
+	at bmicalc.bbd.StepDefinitions.bmi_category_should_be(StepDefinitions.java:66)
+	at ✽.BMI category should be "UNDERWEIGHT"(classpath:bmicalc/bbd/bmi.feature:35)
+]]></failure>
+    <system-out><![CDATA[
+@tag @tag2
+Scenario: Categorize BMI as underweight     &amp#27;[90m# bmicalc/bbd/bmi.feature:32&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mBMI is &amp#27;[0m&amp#27;[32m&amp#27;[1m18.4&amp#27;[0m                         &amp#27;[90m# bmicalc.bbd.StepDefinitions.bmi_is(java.lang.Double)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mBMI category is determined&amp#27;[0m           &amp#27;[90m# bmicalc.bbd.StepDefinitions.bmi_category_is_determined()&amp#27;[0m
+  &amp#27;[31mThen &amp#27;[0m&amp#27;[31mBMI category should be &amp#27;[0m&amp#27;[31m&amp#27;[1m"UNDERWEIGHT"&amp#27;[0m &amp#27;[90m# bmicalc.bbd.StepDefinitions.bmi_category_should_be(java.lang.String)&amp#27;[0m
+      &amp#27;[31morg.opentest4j.AssertionFailedError: expected: java.lang.String@26ceffa8<UNDERWEIGHT> but was: bmicalc.ObesityCategory@600b90df<UNDERWEIGHT>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1142)
+	at bmicalc.bbd.StepDefinitions.bmi_category_should_be(StepDefinitions.java:66)
+	at ✽.BMI category should be "UNDERWEIGHT"(classpath:bmicalc/bbd/bmi.feature:35)
+&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Categorize BMI as normal" classname="BMI Calculation" time="0.004">
+    <failure message="expected: java.lang.String@130e116b&lt;NORMAL&gt; but was: bmicalc.ObesityCategory@e383572&lt;NORMAL&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: java.lang.String@130e116b<NORMAL> but was: bmicalc.ObesityCategory@e383572<NORMAL>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1142)
+	at bmicalc.bbd.StepDefinitions.bmi_category_should_be(StepDefinitions.java:66)
+	at ✽.BMI category should be "NORMAL"(classpath:bmicalc/bbd/bmi.feature:41)
+]]></failure>
+    <system-out><![CDATA[
+@tag @tag3
+Scenario: Categorize BMI as normal     &amp#27;[90m# bmicalc/bbd/bmi.feature:38&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mBMI is &amp#27;[0m&amp#27;[32m&amp#27;[1m20.0&amp#27;[0m                    &amp#27;[90m# bmicalc.bbd.StepDefinitions.bmi_is(java.lang.Double)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mBMI category is determined&amp#27;[0m      &amp#27;[90m# bmicalc.bbd.StepDefinitions.bmi_category_is_determined()&amp#27;[0m
+  &amp#27;[31mThen &amp#27;[0m&amp#27;[31mBMI category should be &amp#27;[0m&amp#27;[31m&amp#27;[1m"NORMAL"&amp#27;[0m &amp#27;[90m# bmicalc.bbd.StepDefinitions.bmi_category_should_be(java.lang.String)&amp#27;[0m
+      &amp#27;[31morg.opentest4j.AssertionFailedError: expected: java.lang.String@130e116b<NORMAL> but was: bmicalc.ObesityCategory@e383572<NORMAL>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1142)
+	at bmicalc.bbd.StepDefinitions.bmi_category_should_be(StepDefinitions.java:66)
+	at ✽.BMI category should be "NORMAL"(classpath:bmicalc/bbd/bmi.feature:41)
+&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Categorize BMI as overweight" classname="BMI Calculation" time="0.005">
+    <failure message="expected: java.lang.String@363a52f&lt;OVERWEIGHT&gt; but was: bmicalc.ObesityCategory@60856961&lt;OVERWEIGHT&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: java.lang.String@363a52f<OVERWEIGHT> but was: bmicalc.ObesityCategory@60856961<OVERWEIGHT>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1142)
+	at bmicalc.bbd.StepDefinitions.bmi_category_should_be(StepDefinitions.java:66)
+	at ✽.BMI category should be "OVERWEIGHT"(classpath:bmicalc/bbd/bmi.feature:47)
+]]></failure>
+    <system-out><![CDATA[
+@tag @tag4
+Scenario: Categorize BMI as overweight     &amp#27;[90m# bmicalc/bbd/bmi.feature:44&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mBMI is &amp#27;[0m&amp#27;[32m&amp#27;[1m27.0&amp#27;[0m                        &amp#27;[90m# bmicalc.bbd.StepDefinitions.bmi_is(java.lang.Double)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mBMI category is determined&amp#27;[0m          &amp#27;[90m# bmicalc.bbd.StepDefinitions.bmi_category_is_determined()&amp#27;[0m
+  &amp#27;[31mThen &amp#27;[0m&amp#27;[31mBMI category should be &amp#27;[0m&amp#27;[31m&amp#27;[1m"OVERWEIGHT"&amp#27;[0m &amp#27;[90m# bmicalc.bbd.StepDefinitions.bmi_category_should_be(java.lang.String)&amp#27;[0m
+      &amp#27;[31morg.opentest4j.AssertionFailedError: expected: java.lang.String@363a52f<OVERWEIGHT> but was: bmicalc.ObesityCategory@60856961<OVERWEIGHT>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1142)
+	at bmicalc.bbd.StepDefinitions.bmi_category_should_be(StepDefinitions.java:66)
+	at ✽.BMI category should be "OVERWEIGHT"(classpath:bmicalc/bbd/bmi.feature:47)
+&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Categorize BMI as obese" classname="BMI Calculation" time="0.02">
+    <failure message="expected: java.lang.String@a4add54&lt;OBESE&gt; but was: bmicalc.ObesityCategory@141e5bef&lt;OBESE&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: java.lang.String@a4add54<OBESE> but was: bmicalc.ObesityCategory@141e5bef<OBESE>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1142)
+	at bmicalc.bbd.StepDefinitions.bmi_category_should_be(StepDefinitions.java:66)
+	at ✽.BMI category should be "OBESE"(classpath:bmicalc/bbd/bmi.feature:54)
+]]></failure>
+    <system-out><![CDATA[
+@tag @tag5
+Scenario: Categorize BMI as obese     &amp#27;[90m# bmicalc/bbd/bmi.feature:51&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mBMI is &amp#27;[0m&amp#27;[32m&amp#27;[1m35.0&amp#27;[0m                   &amp#27;[90m# bmicalc.bbd.StepDefinitions.bmi_is(java.lang.Double)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mBMI category is determined&amp#27;[0m     &amp#27;[90m# bmicalc.bbd.StepDefinitions.bmi_category_is_determined()&amp#27;[0m
+  &amp#27;[31mThen &amp#27;[0m&amp#27;[31mBMI category should be &amp#27;[0m&amp#27;[31m&amp#27;[1m"OBESE"&amp#27;[0m &amp#27;[90m# bmicalc.bbd.StepDefinitions.bmi_category_should_be(java.lang.String)&amp#27;[0m
+      &amp#27;[31morg.opentest4j.AssertionFailedError: expected: java.lang.String@a4add54<OBESE> but was: bmicalc.ObesityCategory@141e5bef<OBESE>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1142)
+	at bmicalc.bbd.StepDefinitions.bmi_category_should_be(StepDefinitions.java:66)
+	at ✽.BMI category should be "OBESE"(classpath:bmicalc/bbd/bmi.feature:54)
+&amp#27;[0m
+]]></system-out>
+  </testcase>
+</testsuite>

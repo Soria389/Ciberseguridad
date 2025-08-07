@@ -1,0 +1,17 @@
+main/java/chess/pieces/Pawn.class
+main/java/boardgame/Position.class
+main/java/chess/ChessMatch.class
+main/java/chess/ChessPiece.class
+main/java/application/Program.class
+main/java/chess/pieces/Knight.class
+main/java/boardgame/Piece.class
+main/java/chess/pieces/Rook.class
+main/java/chess/ChessPosition.class
+main/java/application/UI.class
+main/java/chess/pieces/King.class
+main/java/chess/Color.class
+main/java/chess/pieces/Bishop.class
+main/java/boardgame/BoardException.class
+main/java/chess/ChessException.class
+main/java/chess/pieces/Queen.class
+main/java/boardgame/Board.class
